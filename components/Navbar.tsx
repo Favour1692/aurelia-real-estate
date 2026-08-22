@@ -3,8 +3,8 @@
 import { navdata } from "@/constants";
 import Link from "next/link";
 import { useState, useEffect } from "react";
-import { IoClose } from "react-icons/io5";
-import { TiThMenu } from "react-icons/ti";
+import { VscChromeClose } from "react-icons/vsc";
+import { VscMenu } from "react-icons/vsc";
 import Mode from "./Mode";
 import Mobilemenu from "./Mobilemenu";
 import { usePathname } from "next/navigation";
@@ -82,9 +82,9 @@ const Navbar = () => {
             <Mode />
             <div className="text-2xl z-100" onClick={handleClick}>
               {open ? (
-                <IoClose className="text-crimson font-semibold" />
+                <VscChromeClose className="text-crimson font-semibold" />
               ) : (
-                <TiThMenu className="text-crimson font-semibold" />
+                <VscMenu className="text-crimson font-semibold" />
               )}
             </div>
           </div>

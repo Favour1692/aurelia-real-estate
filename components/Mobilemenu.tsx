@@ -25,11 +25,11 @@ const Mobilemenu = ({ open, handleClick }: MobileMenuProps) => {
         >
           {/* backdrop blur */}
           <div
-            className="absolute inset-0 bg-black/30 backdrop-blur-sm z-10"
+            className="absolute inset-0 bg-black/40 z-10"
             onClick={handleClick}
           />
           {/* menu panel */}
-          <div className="pt-15 absolute top-0 left-0 w-full h-[50vh] bg-burntblue text-fog shadow-lg flex flex-col gap-8 pl-6 sm:pl-8 z-20 font-semibold">
+          <div className="py-15 absolute top-0 left-0 w-full h-auto bg-fog dark:bg-charcoal text-charcoal dark:text-fog shadow-lg flex flex-col gap-8 pl-6 sm:pl-8 z-20 font-semibold">
             {navdata.map((data) => {
               const isActive = pathname === data.href;
               return (
@@ -40,7 +40,7 @@ const Mobilemenu = ({ open, handleClick }: MobileMenuProps) => {
                   className={`${
                     isActive
                       ? `text-crimson font-semibold text-lg`
-                      : `text-fog font-semibold text-lg`
+                      : `text-charcoal dark:text-fog font-semibold text-lg`
                   }  `}
                 >
                   {data.title}
